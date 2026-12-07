@@ -4,7 +4,7 @@
     </div>
     <div style="flex: 1; min-width: 300px;">
         <h2 style="margin: 0 0 0.5rem 0; font-size: 2.5rem; color: #1e9688;">Hubert Skwarliński</h2>
-        <p style="margin: 0; font-size: 1.2rem; color: #6b7280; font-weight: 500;">Data Scientist | AI Developer | ML Engineer</p>
+        <p style="margin: 0; font-size: 1.2rem; color: #6b7280; font-weight: 500;">Data Scientist</p>
     </div>
 </div>
 
@@ -19,7 +19,7 @@ Jestem **Data Scientist (AI/ML)** z pasją do tworzenia inteligentnych rozwiąza
 
 ### 🎓 Wykształcenie
 
-- **Informatyka (studia I stopnia, stacjonarne)**, Polsko-Japońska Akademia Technik Komputerowych (PJATK), Warszawa, rok 1
+- **Informatyka**, Polsko-Japońska Akademia Technik Komputerowych w Warszawie
 - **Technik informatyk**: kwalifikacje zawodowe **INF.02** (administracja i eksploatacja systemów komputerowych, urządzeń peryferyjnych i lokalnych sieci komputerowych) oraz **INF.03** (tworzenie i administrowanie stronami internetowymi oraz bazami danych)
 
 ### 📜 Certyfikaty
@@ -42,6 +42,7 @@ Jestem **Data Scientist (AI/ML)** z pasją do tworzenia inteligentnych rozwiąza
 
 ### 🐍 Języki programowania
 - **Python**
+- **Java**
 
 ### 🤖 AI/ML
 - **OpenAI**
