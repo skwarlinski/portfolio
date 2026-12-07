@@ -17,23 +17,23 @@ Jestem **Data Scientist (AI/ML)** z pasją do tworzenia inteligentnych rozwiąza
 
 ## O Mnie
 
-### 🎓 Wykształcenie {#wyksztacenie}
+### 🎓 Wykształcenie
 
-- **Technik informatyk** (w trakcie nauki)
-- Zaliczone: INF.02 – Administracja i eksploatacja systemów komputerowych, urządzeń peryferyjnych i lokalnych sieci komputerowych 
-- W trakcie przygotowań do: INF.03 – Tworzenie i administrowanie stronami internetowymi oraz bazami danych
-- **Planowana matura: 2026**
+- **Informatyka (studia I stopnia, stacjonarne)**, Polsko-Japońska Akademia Technik Komputerowych (PJATK), Warszawa, rok 1
+- **Technik informatyk**: kwalifikacje zawodowe **INF.02** (administracja i eksploatacja systemów komputerowych, urządzeń peryferyjnych i lokalnych sieci komputerowych) oraz **INF.03** (tworzenie i administrowanie stronami internetowymi oraz bazami danych)
 
-### 📜 Certyfikaty {#certyfikaty}
+### 📜 Certyfikaty
 
-- Kurs **Data Science AI/ML** od **GOTOIT sp. z o.o.** 
-- Kurs **Umiejęności Jutra AI** od **Google**
+- **Umiejętności Jutra AI**, Google (2025): NotebookLM, RAG
+- **Pracuj w AI: Zostań Data Scientist od Zera**, GOTOIT sp. z o.o. (2025): Data Science, Python
+- **Python (Basic)**, HackerRank (2025)
 
-### 💼 Doświadczenie {#doswiadczenie}
+### 💼 Doświadczenie
 
-- **7 miesięcy** - intensywnej nauki Data Science AI/ML
-- **4 miesiące** - członek elitarnej grupy Masterclass - rozszerzenie kursu Data Science
-- **5 tygodni** - intensywnej nauki Umiejętności Jutra AI
+- **7 miesięcy** intensywnej nauki Data Science AI/ML
+- **4 miesiące** w grupie Masterclass, rozszerzeniu kursu Data Science
+- **5 tygodni** intensywnej nauki Umiejętności Jutra AI
+- **Projekty własne:** RAG-Finance, Zaplanuj.to, Chat AI, AI Półmaraton, Find Friends, Audio Notes, czyli aplikacje end-to-end z ML, LLM i wdrożeniem w chmurze
 
 
 ---
